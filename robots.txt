@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ocr-web-app.example.com/sitemap.xml
+Sitemap: https://ocr.abdell.dev/sitemap.xml
