@@ -2,7 +2,7 @@
   <!-- OCR Web App mark: a galley proof (three lines of type) with the second
        line circled in proofreader's blue pencil. Below 20 px it simplifies to
        two pixel-aligned lines and the ring. Same drawing as components/AppLogo.vue.
-       PNG/ICO icons are generated from this file with `pnpm icons`. -->
+       Source: icons/icon.svg; the icons in public/ come from it with `pnpm icons`. -->
   <style>
     .paper { fill: #FFFFFF }
     .ink { stroke: #1A1C1E }
