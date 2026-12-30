@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{Qt as e,yn as t}from"#entry";import{t as n}from"./1heZAIef.js";import{f as r}from"./D7eHP14L.js";var i=r({},[[`render`,function(r,i){return t(),e(n,{lang:`es`})}]]);export{i as default};

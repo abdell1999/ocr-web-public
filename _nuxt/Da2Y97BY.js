@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Cn as e,tn as t}from"#entry";import{t as n}from"./DEDai_zm.js";import{p as r}from"./nfnh1N3u.js";var i=r({},[[`render`,function(r,i){return e(),t(n,{lang:`en`})}]]);export{i as default};
