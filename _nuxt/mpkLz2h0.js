@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Tn as e,rn as t}from"#entry";import{t as n}from"./DlsBwszP.js";import{p as r}from"./Dqa0I-5_.js";var i=r({},[[`render`,function(r,i){return e(),t(n,{lang:`en`})}]]);export{i as default};
